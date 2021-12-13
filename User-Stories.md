@@ -70,6 +70,12 @@ Logged in Users can click the "Become a Tasker" button in the nav bar and fill o
      - [ ] Years of experience
      - [ ] Zip code
      - [ ] Price Per Hour
-- On clicking the submit button the user will be redirected to tasker profile page
+- On clicking the submit button the user will be redirected to Tasker profile page
 - The users should be able to edit his details and delete his tasker account in this page. 
 - The user will be distinguished in the Account Page with a Tasker Badge.  
+
+### Bonus Feature
+### Reviews and Ratings for Taskers
+- All reviews will be displayed in the Tasker Profile Page.
+- If the review belong to a particular user they will be allowed to edit and delete them.
+- Also users can post review in the Tasker Profile Page using a form display
