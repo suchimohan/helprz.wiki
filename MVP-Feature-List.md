@@ -20,18 +20,19 @@
   - users are provided a confirmation page before booking
   - users can edit and delete their bookings 
 
-### 5.Reviews and Ratings for Taskers
+### 5.Become a Tasker
   - Full CRUD
-  - users can add reviews and ratings for the Taskers
-  - reviews and ratings can be viewed in the Taskers profile page
-  - users can edit and delete their own reviews & ratings. 
+  - Allow users to become a tasker
 
 ### 6.Create a production ReadMe
 
 ### Bonus features (if time allows):
-1.Become a Tasker
+
+1.Reviews and Ratings for Taskers
   - Full CRUD
-  - Allow users to become a tasker
+  - users can add reviews and ratings for the Taskers
+  - reviews and ratings can be viewed in the Taskers profile page
+  - users can edit and delete their own reviews & ratings. 
 
 2.Mock Payment & Billing
   - Implement mock payments and billings. 
