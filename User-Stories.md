@@ -64,7 +64,7 @@ A logged in user can view their details in this page
 
 ### Become a Tasker
 Logged in Users can click the "Become a Tasker" button in the nav bar and fill out a form to become a tasker.
-The form contains the below fields:
+- The form contains the below fields:
      - [ ] Task Name
      - [ ] Description
      - [ ] Years of experience
