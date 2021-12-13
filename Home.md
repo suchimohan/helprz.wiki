@@ -1,1 +1,9 @@
 Welcome to the Helprz wiki, a TaskRabbit clone. Useful site to find help for your tasks limited to a certain location.   
+
+### Table of content
+
+- [Features](https://github.com/suchimohan/helprz/wiki/MVP-Feature-List)
+- [Database schema]()
+- [User stories](https://github.com/suchimohan/helprz/wiki/User-Stories)
+- [API documentation]()
+- [Front End routes]()
