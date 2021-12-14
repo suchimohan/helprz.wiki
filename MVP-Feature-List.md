@@ -11,8 +11,8 @@
   - The users can search or select the task of their choice from available options
 
 ### 3.Provide task details
-  - The users would fill a form providing zip code for where the job is and elaborate on the task.
-  - Based on the zip code logged in users can see the available taskers and their profile
+  - The users would fill a form providing city for where the job is and elaborate on the task.
+  - Based on the city logged in users can see the available taskers and their profile
 
 ### 4.Select tasker price & confirm 
   - Full CRUD
