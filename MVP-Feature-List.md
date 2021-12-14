@@ -28,10 +28,10 @@
 
 ### Bonus features (if time allows):
 
-## 1.Reviews and Ratings for Taskers
+- ## 1.Reviews and Ratings for Taskers
   - Full CRUD
   - users can add reviews and ratings for the Taskers
   - reviews and ratings can be viewed in the Taskers profile page
   - users can edit and delete their own reviews & ratings. 
-## 2.Mock Payment & Billing
+- ## 2.Mock Payment & Billing
   - Implement mock payments and billings. 
