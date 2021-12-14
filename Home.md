@@ -5,5 +5,4 @@ Welcome to the Helprz wiki, a TaskRabbit clone. Useful site to find help for you
 - [Features](https://github.com/suchimohan/helprz/wiki/MVP-Feature-List)
 - [Database schema]()
 - [User stories](https://github.com/suchimohan/helprz/wiki/User-Stories)
-- [API documentation]()
-- [Front End routes]()
+- [Wireframes](https://github.com/suchimohan/helprz/wiki/Wireframes)
