@@ -1,11 +1,11 @@
-## Sign-Up
+### Sign-Up
 A new user should be able to create an account via a sign-up form
 - [ ] A link in the nav bar will direct to Sign Up form (only when not already logged in)
 - [ ] After filling out the form and clicking on Submit button an account is created. 
 - [ ] The new user will be redirected to homepage displaying Account Button in the nav bar (which on click would display the user details page) indicating that the account has been created and user is logged in. 
 - [ ] Any errors would be rendered on top of the page 
 
-## Log-in
+### Log-in
 A registered user should to be able to login via the log-in page
 - [ ] A link in the nav bar will direct to Log In page (only when not already logged in)
 - [ ] A DemoUser button will be available in the Log In page for the users to check out the application without signing up. 
@@ -13,7 +13,7 @@ A registered user should to be able to login via the log-in page
 - [ ] The new user will be redirected to homepage displaying Account Button in the nav bar (which on click would display the user details page) indicating that the account has been created and user is logged in. 
 - [ ] Any errors would be rendered on top of the page 
 
-## Log-Out
+### Log-Out
 A logged in user should be able to log out 
 - [ ] A button in the nav bar will Log out the users redirecting to splash landing page (only when already logged in)
 
