@@ -11,7 +11,7 @@
 ![Home Page](https://res.cloudinary.com/dpdawijui/image/upload/v1639450071/Home_Page_z4d9ho.png)
 
 ### Task Details Form
-![Task Details Form](https://res.cloudinary.com/dpdawijui/image/upload/v1639450244/Task_Details_Form_yzwszx.png)
+![Task Details Form](https://res.cloudinary.com/dpdawijui/image/upload/v1639456930/Task_details_form_jlgybu.png)
 
 ### Choosing Tasker Page
 ![Choosing Tasker Page](https://res.cloudinary.com/dpdawijui/image/upload/v1639450034/Choosing_Tasker_Page_uttcqs.png)
