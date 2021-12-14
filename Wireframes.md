@@ -1,5 +1,7 @@
-
+### Splash Landing Page
 ![Splash Page](https://res.cloudinary.com/dpdawijui/image/upload/v1639450214/Splash_Page_qucm6c.png)
+
+
 ![Sign Up Page](https://res.cloudinary.com/dpdawijui/image/upload/v1639450182/Sign_up_page_a0arvb.png)
 ![Log In page](https://res.cloudinary.com/dpdawijui/image/upload/v1639450104/Log_in_page_mvaymn.png)
 ![Home Page](https://res.cloudinary.com/dpdawijui/image/upload/v1639450071/Home_Page_z4d9ho.png)
