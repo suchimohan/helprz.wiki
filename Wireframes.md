@@ -26,7 +26,7 @@
 ![Account Page](https://res.cloudinary.com/dpdawijui/image/upload/v1639449649/Account_Page_zsqd2j.png)
 
 ### Become A Tasker Page
-![Become A Tasker Page](https://res.cloudinary.com/dpdawijui/image/upload/v1639449897/Become_a_tasker_fomr_mdvtux.png)
+![Become A Tasker Page](https://res.cloudinary.com/dpdawijui/image/upload/v1639457433/Become_a_tasker_form_i0pbe0.png)
 
 ### Tasker Profile Page
 ![Tasker Profile Page](https://res.cloudinary.com/dpdawijui/image/upload/v1639450292/Tasker_Profile_Page_ohu5zk.png)
