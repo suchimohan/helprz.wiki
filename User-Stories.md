@@ -78,7 +78,7 @@ Logged in Users can click the "Become a Tasker" button in the nav bar and fill o
      - [ ] Task Name
      - [ ] Description
      - [ ] Years of experience
-     - [ ] Zip code
+     - [ ] City
      - [ ] Price Per Hour
 - On clicking the submit button the user will be redirected to Tasker profile page
 - The users should be able to edit his details and delete his tasker account in this page. 
