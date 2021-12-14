@@ -42,9 +42,9 @@ All users can choose a task
 - On choosing the task the user would be directed to task details page. 
 
 ### Provide task details
-All users will fill and submit a form with their zip code and elaborating on their task
+All users will fill and submit a form with their city and elaborating on their task
 - The form contains the below fields:
-     - [ ] Zip Code
+     - [ ] city
      - [ ] Task Options
      - [ ] TELL US THE DETAILS OF YOUR TASK
 - On clicking the submit button if the user is not logged in
