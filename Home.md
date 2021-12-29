@@ -3,7 +3,7 @@ Welcome to the Helprz wiki, a TaskRabbit clone. Useful site to find help for you
 ### Table of content
 
 - [Features](https://github.com/suchimohan/helprz/wiki/MVP-Feature-List)
-- [Database schema]()
+- [Database schema](https://github.com/suchimohan/helprz/wiki/Database-Schema)
 - [User stories](https://github.com/suchimohan/helprz/wiki/User-Stories)
 - [Wireframes](https://github.com/suchimohan/helprz/wiki/Wireframes)
 - [API Documentation]
