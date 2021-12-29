@@ -6,5 +6,5 @@ Welcome to the Helprz wiki, a TaskRabbit clone. Useful site to find help for you
 - [Database schema](https://github.com/suchimohan/helprz/wiki/Database-Schema)
 - [User stories](https://github.com/suchimohan/helprz/wiki/User-Stories)
 - [Wireframes](https://github.com/suchimohan/helprz/wiki/Wireframes)
-- [API Documentation]
+- [API Documentation](https://github.com/suchimohan/helprz/wiki/API-Documentation)
 - [FrontEnd Routes](https://github.com/suchimohan/helprz/wiki/Frontend-Routes)
