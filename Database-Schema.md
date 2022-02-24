@@ -1,1 +1,1 @@
-![Database Schema](https://res.cloudinary.com/dpdawijui/image/upload/v1639459353/DB_Schema_mjj63v.png)
+![Database Schema](https://res.cloudinary.com/dpdawijui/image/upload/v1645681366/Helprz-DBSchema_sgwzc9.png)
